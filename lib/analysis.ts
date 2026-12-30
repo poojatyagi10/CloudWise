@@ -45,7 +45,7 @@ function simulateScaling(traffic: number[], capacity: number) {
   const required = traffic.map(v => hourlyInstances(v, capacity));
   const peakFixed = Math.max(...required, C.minimumInstances);
   // A scale-up request at hour h is available from h+1. Downscaling is immediate.
-  let active = C.minimumInstances;
+  let active: number=C.minimumInstances;
   const activeByHour: number[] = [];
   const breaches: number[] = [];
   for (let h = 0; h < 24; h++) {
