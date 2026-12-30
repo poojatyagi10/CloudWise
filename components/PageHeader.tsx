@@ -1,0 +1,1 @@
+export default function PageHeader({title,subtitle}:{title:string;subtitle:string}) { return <div className="topline"><div><div className="eyebrow">CloudWise / ABES Cloud Advisor</div><h1 className="h1">{title}</h1><div className="sub">{subtitle}</div></div><span className="pill">● System Ready · Simulated billing</span></div>; }
